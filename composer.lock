@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "eb4bb01b73af7c4c18957ca0eeafe340",
+    "content-hash": "7cfd9ed2d6840dc02e44d917ac1813e4",
     "packages": [
         {
             "name": "brick/math",
@@ -9016,11 +9016,11 @@
         },
         {
             "name": "wefabric/wp-support",
-            "version": "v2.8.2",
+            "version": "v2.8.3",
             "source": {
                 "type": "git",
                 "url": "git@bitbucket.org:slicklabs/wp-support.git",
-                "reference": "b26db618fe6f2bcfb6cb835890f0dd008f52f04e"
+                "reference": "3f927e7624f6c08630d0b9f69fc679457cf447ac"
             },
             "require": {
                 "hellonico/acf-country": "*",
@@ -9056,7 +9056,7 @@
                 }
             ],
             "description": "WPSupport helpers for WordPress",
-            "time": "2026-10-27T11:49:18+00:00"
+            "time": "2026-10-27T11:54:58+00:00"
         },
         {
             "name": "wefabric/wp-video-indexer",
