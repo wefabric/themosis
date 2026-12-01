@@ -64,17 +64,17 @@
     }
   },
   "require": {
-    "php": "^8.0",
+    "php": "^8.5",
     "johnpbloch/wordpress-core": "^6.0.0",
     "johnpbloch/wordpress-core-installer": "^2.0",
-    "themosis/framework": "dev-wefabric-laravel-12",
+    "themosis/framework": "dev-laravel-13-upgrade",
     "wefabric/wp-establishments": "*",
     "wefabric/wp-faq": "*",
     "wefabric/wp-style-customizer": "*",
-    "wefabric/wp-support": "^2.8.3"
+    "wefabric/wp-support": "dev-laravel-13-deprecations"
   },
   "require-dev": {
-    "phpunit/phpunit": "^9.0"
+    "phpunit/phpunit": "^12.2"
   },
   "extra":{
     "installer-paths": {
